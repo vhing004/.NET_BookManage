@@ -1,0 +1,23 @@
+K:\bo mon\Net 1\Quanlysach\bin\Debug\net8.0-windows\Quanlysach.exe
+K:\bo mon\Net 1\Quanlysach\bin\Debug\net8.0-windows\Quanlysach.deps.json
+K:\bo mon\Net 1\Quanlysach\bin\Debug\net8.0-windows\Quanlysach.runtimeconfig.json
+K:\bo mon\Net 1\Quanlysach\bin\Debug\net8.0-windows\Quanlysach.dll
+K:\bo mon\Net 1\Quanlysach\bin\Debug\net8.0-windows\Quanlysach.pdb
+K:\bo mon\Net 1\Quanlysach\obj\Debug\net8.0-windows\Quanlysach.FormQLS.resources
+K:\bo mon\Net 1\Quanlysach\obj\Debug\net8.0-windows\Quanlysach.csproj.GenerateResource.cache
+K:\bo mon\Net 1\Quanlysach\obj\Debug\net8.0-windows\Quanlysach.GeneratedMSBuildEditorConfig.editorconfig
+K:\bo mon\Net 1\Quanlysach\obj\Debug\net8.0-windows\Quanlysach.AssemblyInfoInputs.cache
+K:\bo mon\Net 1\Quanlysach\obj\Debug\net8.0-windows\Quanlysach.AssemblyInfo.cs
+K:\bo mon\Net 1\Quanlysach\obj\Debug\net8.0-windows\Quanlysach.csproj.CoreCompileInputs.cache
+K:\bo mon\Net 1\Quanlysach\obj\Debug\net8.0-windows\Quanlysach.dll
+K:\bo mon\Net 1\Quanlysach\obj\Debug\net8.0-windows\refint\Quanlysach.dll
+K:\bo mon\Net 1\Quanlysach\obj\Debug\net8.0-windows\Quanlysach.pdb
+K:\bo mon\Net 1\Quanlysach\obj\Debug\net8.0-windows\Quanlysach.genruntimeconfig.cache
+K:\bo mon\Net 1\Quanlysach\obj\Debug\net8.0-windows\ref\Quanlysach.dll
+K:\bo mon\Net 1\Quanlysach\obj\Debug\net8.0-windows\Quanlysach.Form1.resources
+K:\bo mon\Net 1\Quanlysach\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+K:\bo mon\Net 1\Quanlysach\obj\Debug\net8.0-windows\Quanlysach.csproj.AssemblyReference.cache
+K:\bo mon\Net 1\Quanlysach\obj\Debug\net8.0-windows\Quanlysach.csproj.Up2Date
+D:\Visual Studio\Quanlysach\obj\Debug\net8.0-windows\Quanlysach.dll
+D:\Visual Studio\Quanlysach\obj\Debug\net8.0-windows\refint\Quanlysach.dll
+D:\Visual Studio\Quanlysach\obj\Debug\net8.0-windows\Quanlysach.pdb

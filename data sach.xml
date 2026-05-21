@@ -1,0 +1,55 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="Books" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Books">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="STT" type="xs:string" minOccurs="0" />
+                <xs:element name="Mã_x0020_sách" type="xs:string" minOccurs="0" />
+                <xs:element name="Tên_x0020_sách" type="xs:string" minOccurs="0" />
+                <xs:element name="Tác_x0020_giả" type="xs:string" minOccurs="0" />
+                <xs:element name="Thể_x0020_loại" type="xs:string" minOccurs="0" />
+                <xs:element name="Năm_x0020_xuất_x0020_Bản" type="xs:string" minOccurs="0" />
+                <xs:element name="Nhà_x0020_xuất_x0020_bản" type="xs:string" minOccurs="0" />
+                <xs:element name="Mô_x0020_tả" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Books>
+    <STT>1</STT>
+    <Mã_x0020_sách>gdfsgsdfg</Mã_x0020_sách>
+    <Tên_x0020_sách>gdfsgsdfg</Tên_x0020_sách>
+    <Tác_x0020_giả>fdgfsd</Tác_x0020_giả>
+    <Thể_x0020_loại />
+    <Năm_x0020_xuất_x0020_Bản>gsdfg</Năm_x0020_xuất_x0020_Bản>
+    <Nhà_x0020_xuất_x0020_bản />
+    <Mô_x0020_tả>gdfgdf gfdg sdf mo ta</Mô_x0020_tả>
+  </Books>
+  <Books>
+    <STT>2</STT>
+    <Mã_x0020_sách>dfsgsdfgfsd</Mã_x0020_sách>
+    <Tên_x0020_sách>Cộng hòa xã hội</Tên_x0020_sách>
+    <Tác_x0020_giả>gsdf</Tác_x0020_giả>
+    <Thể_x0020_loại>sdfgdfsgsdf</Thể_x0020_loại>
+    <Năm_x0020_xuất_x0020_Bản>fsdgsdfg</Năm_x0020_xuất_x0020_Bản>
+    <Nhà_x0020_xuất_x0020_bản />
+    <Mô_x0020_tả />
+  </Books>
+  <Books>
+    <STT>3</STT>
+    <Mã_x0020_sách>fdg fsdg dfsg dsfg</Mã_x0020_sách>
+    <Tên_x0020_sách>fdg fsdg dfsg dsfg</Tên_x0020_sách>
+    <Tác_x0020_giả>sdfg</Tác_x0020_giả>
+    <Thể_x0020_loại>sdfgdfsgsdf</Thể_x0020_loại>
+    <Năm_x0020_xuất_x0020_Bản>dfsgdsf</Năm_x0020_xuất_x0020_Bản>
+    <Nhà_x0020_xuất_x0020_bản />
+    <Mô_x0020_tả />
+  </Books>
+</NewDataSet>
